@@ -1,0 +1,22 @@
+title: "Karlee‘s Web"
+url: "https://acorn-22.github.io"
+github_profile: "https://github.com/Acorn-22"
+description: Personal notes and thoughts.
+lang: zh-CN
+collections:
+  notes:
+    output: true
+    permalink: /notes/:name.html
+    sort_by: date
+defaults:
+  - scope:
+      path: ""
+      type: notes
+    values:
+      layout: note
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+exclude:
+  - README.md
