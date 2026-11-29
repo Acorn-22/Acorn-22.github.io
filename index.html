@@ -1,19 +1,44 @@
----
-layout: default
----
 
-<section id="notes" class="notes">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Karlee’s Web</title>
+
+  <style>
+    body {
+      max-width: 680px;
+      margin: 80px auto;
+      padding: 0 24px;
+      background: #ffffff;
+      color: #222222;
+      font-family: "Palatino Linotype", Palatino, "Book Antiqua", serif;
+      font-size: 18px;
+      line-height: 1.7;
+    }
+
+    h1 {
+      font-size: 32px;
+      font-weight: bold;
+      margin-bottom: 24px;
+    }
+
+    a {
+      color: #315c91;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+
+<body>
   <h1>Notes</h1>
 
-  <ul class="note-list">
-    {% assign sorted_notes = site.notes | sort: 'date' | reverse %}
-    {% for note in sorted_notes %}
-    <li>
-      <a href="{{ note.url | relative_url }}">
-        {{ note.title | escape }}
-      </a>
-    </li>
-    {% endfor %}
-  </ul>
-</section>
-
+  <p><a href="lec9.pdf">Lec 9</a></p>
+</body>
+</html>
